@@ -1,0 +1,102 @@
+{% extends 'core/base.html' %}
+
+{% block title %}¿Quién soy?{% endblock %}
+
+{% block background %}{% load static %}{% static 'core/img/about-bg.jpg' %}{% endblock %}
+
+{% block headers %}
+<h1>Sobre Mí</h1>
+<span class="subheading">Código, café y bugs</span>
+{% endblock %}
+
+{% block content %}
+<div class="row"> 
+    <div class="col-lg-3 col-md-4 offset-lg-1">
+        <img class="img-fluid avatar" src="{% static 'core/img/avatar.jpg' %}" alt="">
+    </div>
+    <div class="col-lg-7 col-md-8">
+        <h2 class="section-heading">Ortega Rangel Clarence Isai</h2>   
+        <p>Soy un desarrollador que convierte cafeína en código. Mi hábitat natural es una silla ergonómica frente a dos monitores.</p>
+        <p>Paso la mitad de mi vida escribiendo código y la otra mitad preguntándome por qué no funciona (o por qué funciona, que es peor).</p>
+        <p>No busco la perfección, busco que compile sin <i>warnings</i>.</p>
+    </div>
+</div>
+
+<hr class="my-4">
+
+<div class="row">
+    <div class="col-lg-10 col-md-12 mx-auto">
+        <h3 class="section-heading text-center mb-5">Mi Arsenal de Habilidades</h3>
+        
+        <div class="row">
+            <div class="col-md-6">
+                
+                <h4 class="mb-4" style="border-bottom: 2px solid red; display:inline-block;">Aventuras (Experiencia)</h4>
+                
+                <div class="mb-4">
+                    <h5 class="mb-1">Domador de Pixeles (UX Dev)</h5>
+                    <span class="text-muted small">2017 - Presente</span>
+                    <p class="mt-2">Lucho contra el CSS a diario. Hago que los botones sean lo suficientemente bonitos para que la gente quiera hacer clic en ellos.</p>
+                </div>
+
+                <div class="mb-4">
+                    <h5 class="mb-1">Hechicero de JavaScript</h5>
+                    <span class="text-muted small">2016 - 2017</span>
+                    <p class="mt-2">Descubrí el poder de <code>console.log('aqui')</code>. Hice que las cosas se movieran y desaparecieran mágicamente.</p>
+                </div>
+
+                 <h4 class="mb-4 mt-5" style="border-bottom: 2px solid red; display:inline-block;">Entrenamiento (Educación)</h4>
+
+                <div class="mb-4">
+                    <h5 class="mb-1">Ingeniería en Sistemas (Casi)</h5>
+                    <span class="text-muted small">2017 - Presente</span>
+                    <p class="mt-2">Aprendiendo a hablar con las máquinas. Mi lenguaje principal es la cafeína y la paciencia.</p>
+                </div>
+
+                <div class="mb-4">
+                    <h5 class="mb-1">Diploma en "Googlear Errores"</h5>
+                    <span class="text-muted small">2016 - 2017</span>
+                    <p class="mt-2">Nivel experto en Stack Overflow. Sé copiar y pegar código con mucho estilo.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                
+                <h4 class="mb-4" style="border-bottom: 2px solid red; display:inline-block;">Superpoderes (Skills)</h4>
+
+                <p class="mb-1">HTML5 & CSS3 (Centrar un DIV)</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-danger" role="progressbar" style="width: 90%"></div>
+                </div>
+
+                <p class="mb-1">SQL (Select * y rezar)</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-danger" role="progressbar" style="width: 70%"></div>
+                </div>
+                
+                 <p class="mb-1">Manejo de Memes (Vital)</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-danger" role="progressbar" style="width: 100%"></div>
+                </div>
+
+                 <p class="mb-1">Ctrl + Z (Mi mejor amigo)</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-danger" role="progressbar" style="width: 99%"></div>
+                </div>
+
+                <h4 class="mb-4 mt-5" style="border-bottom: 2px solid red; display:inline-block;">Idiomas</h4>
+                
+                <p class="mb-1">Español (Experto en dichos)</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-danger" role="progressbar" style="width: 100%"></div>
+                </div>
+
+                <p class="mb-1">Inglés (Con subtítulos)</p>
+                <div class="progress mb-3">
+                    <div class="progress-bar bg-danger" role="progressbar" style="width: 60%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
