@@ -1,6 +1,12 @@
+# Django
+*.log
+*.pot
 *.pyc
-__pycache__
+__pycache__/
 db.sqlite3
-/env
-/venv
-.DS_Store
+media/
+
+# Entornos virtuales (si usas env)
+env/
+venv/
+.env
